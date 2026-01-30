@@ -135,11 +135,23 @@
   --sidebar-ring: oklch(0.556 0 0);
 }
 
+@layer utilities {
+  :root {
+    --font-poppins: "Poppins", sans-serif;
+  }
+  body {
+    font-family: var(--font-poppins);
+  }
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;
   }
   body {
     @apply bg-background text-foreground;
+  }
+  .hoverEffect {
+    @apply transition-all duration-300 ease-in-out;
   }
 }
